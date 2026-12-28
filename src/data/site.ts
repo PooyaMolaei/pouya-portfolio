@@ -59,7 +59,17 @@ export const projects: Project[] = [
         summary:
             'A core banking engine written in Java and developed in the open as a YouTube series, starting with a full tour of the codebase.',
         detail: 'A REST API for deposits, withdrawals, transfers and transaction history, secured with JWT authentication.',
-        tags: ['Java', 'Spring Boot', 'PostgreSQL', 'JWT', 'Docker Compose'],
+        tags: [
+            'Java 21',
+            'Spring Boot',
+            'Spring Security',
+            'Spring Data JPA',
+            'PostgreSQL',
+            'JWT',
+            'JUnit & Mockito',
+            'Docker Compose',
+            'GitHub Actions',
+        ],
         links: [
             {
                 label: 'View code',
@@ -72,7 +82,7 @@ export const projects: Project[] = [
         title: 'SkyLane',
         status: 'in-progress',
         summary:
-            'A drone traffic control system: a full-scale Spring backend with event streaming, caching, security and AI features, containerised and deployed on Kubernetes.',
+            'A drone traffic control system: a full-scale Spring backend being built with event streaming, caching, security and AI features, containerised and designed to run on Kubernetes.',
         detail: 'Built in five planned stages, each reviewed and logged.',
         tags: [
             'Spring Boot',
@@ -82,6 +92,9 @@ export const projects: Project[] = [
             'Redis',
             'Docker',
             'Kubernetes',
+            'PostGIS',
+            'Flyway',
+            'Testcontainers',
         ],
         links: [
             {
